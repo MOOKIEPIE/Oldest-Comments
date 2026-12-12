@@ -10,8 +10,8 @@ class $modify(InfoLayer) {
         Button* button = nullptr;
     };
 
-    bool init(GJGameLevel* p0, GJUserScore* p1, GJLevelList* p2) {
-        if (!InfoLayer::init(p0, p1, p2)) {
+    bool init(GJGameLevel* p0, GJUserScore* p1, GJLevelList* p2, GJEditorSoundConfig* p3) {
+        if (!InfoLayer::init(p0, p1, p2, p3)) {
             return false;
         }
 
